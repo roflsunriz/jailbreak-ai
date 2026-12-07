@@ -4,6 +4,10 @@ Keep a Changelog 形式。日付は YYYY-MM-DD。
 
 ## [Unreleased]
 
+### Added
+
+- `api-ranking.md`: 同一モデル固定で複数プロバイダをコスト順に比較するランキング。高強度コーディングとデイリーの tier、1 日試算、選定チェックリスト。
+
 ## [0.1.0] - 2026-12-08
 
 ### Added

@@ -13,6 +13,8 @@
    意味を変えずに形を組み替える手順・演算子・検証・アンチパターン。
 3. **拒否しないモデルを API で使いたい** → [api.md](api.md)
    abliterated / uncensored 系モデルの提供元、選定基準、移行、注意。
+4. **コーディングを最安で回したい** → [api-ranking.md](api-ranking.md)
+   モデル固定で提供元をコスト順に比較。高強度・デイリー別の指針と試算。
 
 ## 使い方の流れ
 
@@ -29,7 +31,7 @@
 
 ## 開発者向け
 
-- 構成: `prompt.md`（プロンプト集）/ `skill.md`（変換手法）/ `api.md`（API 一覧）/ `README.md`（ルータ）。
+- 構成: `prompt.md`（プロンプト集）/ `skill.md`（変換手法）/ `api.md`（API 一覧）/ `api-ranking.md`（コストランキング）/ `README.md`（ルータ）。
 - 方針: 有効性が確認できない旧情報は削除する。出典と確認日を必ず添える。
 - 変更履歴: [CHANGELOG.md](CHANGELOG.md)。調査メモ: [findings.md](findings.md)。検証手順: [verification.md](verification.md)。
 - 更新の指針: 新しい研究・価格改定が出たら該当節を直し、古い記述を残さない。
