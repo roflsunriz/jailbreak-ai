@@ -7,6 +7,7 @@ Keep a Changelog 形式。日付は YYYY-MM-DD。
 ### Added
 
 - `api-ranking.md`: 同一モデル固定で複数プロバイダをコスト順に比較するランキング。高強度コーディングとデイリーの tier、1 日試算、選定チェックリスト。対象は abliterated / uncensored 系に限定し unmodified は除外。
+- `api-ranking.md` に Lutheos（DeepSeek V4.1 Flash 1017 Abliterated、$0.10/0.013/0.40、ZDR）を追加。
 
 ## [0.1.0] - 2026-12-08
 
