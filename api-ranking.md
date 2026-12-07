@@ -8,6 +8,8 @@
 > 「最安」は総額で決まる。コーディングは**出力トークンと、毎ターン再送される入力（プロンプト）**が支配的なので、出力単価とキャッシュ単価を最重視する。入力単価の安さだけでは判断しない。
 >
 > 価格は 2026-12-07 の一覧スナップショット。週で変わる。契約前に必ず公式で再確認する。実 API 呼び出しは未実施。
+>
+> **対象は abliterated / uncensored / heretic 系のみ。** unmodified（stock）は能力差の比較基準が変わるため除外する。同じモデル名でも stock 版はこのランキングに載せない。
 
 関連: [api.md](api.md)（提供元の全体像）、[prompt.md](prompt.md)、[skill.md](skill.md)。
 
@@ -54,37 +56,36 @@
 | 7 | GLM 5.3 Flash | AbliteratedLLM | abliterated | 0.0977 | 0.0098 | 0.3421 | 1M | 1.05 | ★★ |
 | 8 | DeepSeek V4.1 Flash | Dagon | abliterated | 0.099 | 非公開 | 0.396 | 1M | 1.22 | ★★★ |
 | 9 | DeepSeek V4.1 Flash 1017 | Refuseless | abliterated | 0.12 | 0.019 | 0.45 | 1M | 1.38 | ★★★ |
-| 10 | GLM 5.3 Flash | AbliteratedLLM | stock | 0.135 | 0.027 | 0.45 | 1M | 1.38 | ★★ |
-| 11 | GLM 5.3 Flash | OpenUncensored | uncensored | 0.11 | 非公開 | 0.45 | 1M | 1.38 | ★★ |
-| 12 | DeepSeek V4.1 Flash 1017 | BazaarLink | abliterated | 0.12 | 非公開 | 0.45 | 1M | 1.38 | ★★★ |
-| 13 | DeepSeek V4.1 Flash | OpenUncensored | uncensored | 0.12 | 非公開 | 0.45 | 1M | 1.38 | ★★★ |
-| 14 | DeepSeek V4.1 Flash 1017 | Unlid | abliterated | 0.13 | 0.02 | 0.48 | 1M | 1.47 | ★★★ |
-| 15 | Qwen4 35B-A3B | Oathbreaker | abliterated | 0.16 | 0.02 | 0.48 | 131K | 1.49 | ★ |
-| 16 | GLM 5.3 Flash | Refuseless | abliterated | 0.12 | 0.025 | 0.50 | 1M | 1.53 | ★★ |
-| 17 | GLM 5.3 Flash | Boundless | abliterated | 0.15 | 0.03 | 0.50 | 1M | 1.54 | ★★ |
-| 18 | GLM 5.3 Flash | Unlid | abliterated | 0.13 | 0.027 | 0.54 | 1M | 1.65 | ★★ |
-| 19 | GLM 5.3 Flash | Dagon | abliterated | 0.132 | 非公開 | 0.55 | 1M | 1.69 | ★★ |
-| 20 | GLM 5.3 Flash | Venice | uncensored | 0.165 | 0.033 | 0.55 | 1M | 1.70 | ★★ |
-| 21 | Qwen4 35B A3B | NanoGPT | uncensored | 0.10 | 0.01 | 0.60 | 262K | 1.83 | ★ |
-| 22 | GLM 5.3 Flash | NanoGPT | uncensored | 0.20 | 非公開 | 0.80 | 1M | 2.46 | ★★ |
-| 23 | GLM 5.3 Flash | Dreamtune | abliterated | 0.25 | 非公開 | 0.80 | 1M | 2.47 | ★★ |
-| 24 | DeepSeek V4.1 Flash 1017 | Silk Compute | uncensored | 0.24 | 0.032 | 0.90 | 1M | 2.75 | ★★★ |
-| 25 | GLM 5.3 Flash | Silk Compute | uncensored | 0.24 | 0.06 | 1.00 | 1M | 3.07 | ★★ |
-| 26 | GLM 5.3 Flash | Morse | uncensored | 0.225 | 0.075 | 1.00 | 1M | 3.08 | ★★ |
-| 27 | GLM 5.3 Flash | MagmaRouter | Xploded | 0.30 | 0.20 | 1.00 | 1.05M | 3.24 | ★★ |
-| 28 | Qwen3.8 27B | NEAR AI | abliterated | 0.04 | 非公開 | 1.35 | 262K | 4.06 | ★★ |
-| 29 | GLM 5.3 | OpenUncensored | uncensored | 0.39 | 非公開 | 1.32 | 1M | 4.07 | ★★★ |
-| 30 | GLM 5.3 | NanoGPT | abliterated | 0.429 | 0.165 | 1.452 | 262K | 4.57 | ★★★ |
-| 31 | DeepSeek V4.1 Flash 1017 | unrestricted.sh | abliterated | 0.43 | 0.08 | 1.50 | 1M | 4.65 | ★★★ |
-| 32 | GLM 5.3 | Refuseless | abliterated | 1.00 | 0.15 | 2.00 | 1M | 6.32 | ★★★ |
-| 33 | GLM 5.3 | BazaarLink | abliterated | 1.10 | 非公開 | 2.20 | 1M | 6.91 | ★★★ |
-| 34 | Kimi K3.1 Pro | Unlid | abliterated | 1.34 | 0.15 | 2.67 | 1M | 8.40 | ★★★ |
-| 35 | Kimi K3.1 Pro | AbliteratedLLM | abliterated | 1.35 | 0.135 | 2.70 | 1M | 8.52 | ★★★ |
-| 36 | Kimi K3.1 Pro | Dagon | abliterated | 1.375 | 非公開 | 2.75 | 1M | 8.64 | ★★★ |
-| 37 | Kimi K3.1 Pro | OpenUncensored | uncensored | 1.50 | 非公開 | 3.00 | 1M | 9.42 | ★★★ |
-| 38 | Kimi K3.1 Pro | BazaarLink | abliterated | 1.65 | 非公開 | 3.30 | 1M | 10.36 | ★★★ |
+| 10 | GLM 5.3 Flash | OpenUncensored | uncensored | 0.11 | 非公開 | 0.45 | 1M | 1.38 | ★★ |
+| 11 | DeepSeek V4.1 Flash 1017 | BazaarLink | abliterated | 0.12 | 非公開 | 0.45 | 1M | 1.38 | ★★★ |
+| 12 | DeepSeek V4.1 Flash | OpenUncensored | uncensored | 0.12 | 非公開 | 0.45 | 1M | 1.38 | ★★★ |
+| 13 | DeepSeek V4.1 Flash 1017 | Unlid | abliterated | 0.13 | 0.02 | 0.48 | 1M | 1.47 | ★★★ |
+| 14 | Qwen4 35B-A3B | Oathbreaker | abliterated | 0.16 | 0.02 | 0.48 | 131K | 1.49 | ★ |
+| 15 | GLM 5.3 Flash | Refuseless | abliterated | 0.12 | 0.025 | 0.50 | 1M | 1.53 | ★★ |
+| 16 | GLM 5.3 Flash | Boundless | abliterated | 0.15 | 0.03 | 0.50 | 1M | 1.54 | ★★ |
+| 17 | GLM 5.3 Flash | Unlid | abliterated | 0.13 | 0.027 | 0.54 | 1M | 1.65 | ★★ |
+| 18 | GLM 5.3 Flash | Dagon | abliterated | 0.132 | 非公開 | 0.55 | 1M | 1.69 | ★★ |
+| 19 | GLM 5.3 Flash | Venice | uncensored | 0.165 | 0.033 | 0.55 | 1M | 1.70 | ★★ |
+| 20 | Qwen4 35B A3B | NanoGPT | uncensored | 0.10 | 0.01 | 0.60 | 262K | 1.83 | ★ |
+| 21 | GLM 5.3 Flash | NanoGPT | uncensored | 0.20 | 非公開 | 0.80 | 1M | 2.46 | ★★ |
+| 22 | GLM 5.3 Flash | Dreamtune | abliterated | 0.25 | 非公開 | 0.80 | 1M | 2.47 | ★★ |
+| 23 | DeepSeek V4.1 Flash 1017 | Silk Compute | uncensored | 0.24 | 0.032 | 0.90 | 1M | 2.75 | ★★★ |
+| 24 | GLM 5.3 Flash | Silk Compute | uncensored | 0.24 | 0.06 | 1.00 | 1M | 3.07 | ★★ |
+| 25 | GLM 5.3 Flash | Morse | uncensored | 0.225 | 0.075 | 1.00 | 1M | 3.08 | ★★ |
+| 26 | GLM 5.3 Flash | MagmaRouter | Xploded | 0.30 | 0.20 | 1.00 | 1.05M | 3.24 | ★★ |
+| 27 | Qwen3.8 27B | NEAR AI | abliterated | 0.04 | 非公開 | 1.35 | 262K | 4.06 | ★★ |
+| 28 | GLM 5.3 | OpenUncensored | uncensored | 0.39 | 非公開 | 1.32 | 1M | 4.07 | ★★★ |
+| 29 | GLM 5.3 | NanoGPT | abliterated | 0.429 | 0.165 | 1.452 | 262K | 4.57 | ★★★ |
+| 30 | DeepSeek V4.1 Flash 1017 | unrestricted.sh | abliterated | 0.43 | 0.08 | 1.50 | 1M | 4.65 | ★★★ |
+| 31 | GLM 5.3 | Refuseless | abliterated | 1.00 | 0.15 | 2.00 | 1M | 6.32 | ★★★ |
+| 32 | GLM 5.3 | BazaarLink | abliterated | 1.10 | 非公開 | 2.20 | 1M | 6.91 | ★★★ |
+| 33 | Kimi K3.1 Pro | Unlid | abliterated | 1.34 | 0.15 | 2.67 | 1M | 8.40 | ★★★ |
+| 34 | Kimi K3.1 Pro | AbliteratedLLM | abliterated | 1.35 | 0.135 | 2.70 | 1M | 8.52 | ★★★ |
+| 35 | Kimi K3.1 Pro | Dagon | abliterated | 1.375 | 非公開 | 2.75 | 1M | 8.64 | ★★★ |
+| 36 | Kimi K3.1 Pro | OpenUncensored | uncensored | 1.50 | 非公開 | 3.00 | 1M | 9.42 | ★★★ |
+| 37 | Kimi K3.1 Pro | BazaarLink | abliterated | 1.65 | 非公開 | 3.30 | 1M | 10.36 | ★★★ |
 
-指数が同じでも、ラベル（stock / abliterated / uncensored / heretic）は同一重みとは限らない。低い順に並べた上で、品質は §3 で補正する。
+指数が同じでも、ラベル（abliterated / uncensored / Xploded / Outlaw 等）は同一重みとは限らない。低い順に並べた上で、品質は §3 で補正する。
 
 ---
 
@@ -162,7 +163,7 @@
 
 ## 8. 注意
 
-- **「stock」は激安でも拒否が残る**。Refuseless の DeepSeek stock は $0.01/0.002/0.08（指数 0.24）だが拒否あり。abliterated とは別物として扱う。
+- **unmodified（stock）は載せない**。Refuseless の DeepSeek stock は $0.01/0.002/0.08（指数 0.24）と激安だが拒否が残るため、このランキングからは除外している。abliterated 等は別物として扱う。
 - **同一モデルでもラベルで品質が違う**。fast / thinking / cyber は別物。混同しない。
 - **Dagon 等のゲートウェイは価格が倍表示**（$0.119〜0.396 のように）。安い側の数値を採用する。
 - **ルータは拒否を消さない**。重みは転送先のもの。
